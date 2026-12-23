@@ -1,0 +1,175 @@
+.enclosure-charts {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.enclosure-chart {
+  --chart-color: #24704c;
+  --chart-band: #edf6ed;
+  min-width: 0;
+  border: 1px solid #dce7df;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.enclosure-chart-humidity {
+  --chart-color: #286a91;
+  --chart-band: #edf6fa;
+}
+
+.enclosure-chart-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  min-height: 44px;
+  padding: 8px 14px 3px;
+}
+
+.enclosure-chart-heading h3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--forest, #173d2e);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.enclosure-chart-heading h3 i,
+.enclosure-legend-limit {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--chart-color);
+}
+
+.enclosure-chart-heading h3 small {
+  color: var(--muted, #56675e);
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.enclosure-chart-range {
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--chart-band);
+  color: var(--chart-color);
+  font-size: 11px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.enclosure-chart-plot {
+  position: relative;
+  height: 175px;
+  margin: 0 5px 3px;
+  border-radius: 5px;
+  outline-offset: -2px;
+}
+
+.enclosure-chart-plot:focus-visible {
+  outline: 2px solid var(--chart-color);
+}
+
+.enclosure-chart-plot canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.enclosure-chart-empty {
+  position: absolute;
+  inset: 15px 16px 26px 47px;
+  display: grid;
+  place-items: center;
+  color: var(--muted, #56675e);
+  font-size: 13px;
+  font-weight: 550;
+  text-align: center;
+  pointer-events: none;
+}
+
+.enclosure-chart-tooltip {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  gap: 4px;
+  width: 174px;
+  max-width: calc(100% - 12px);
+  padding: 6px 9px;
+  transform: translate(-50%, -100%);
+  border: 1px solid #d7e5db;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 3px 12px #122e241a;
+  color: #455a50;
+  font-size: 11px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.enclosure-chart-tooltip.is-below { transform: translateX(-50%); }
+
+.enclosure-chart-tooltip div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.enclosure-chart-tooltip strong {
+  color: var(--chart-color);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.enclosure-chart-tooltip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.enclosure-chart-tooltip em {
+  color: #b94735;
+  font-weight: 650;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.enclosure-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 16px;
+  padding: 0 2px;
+  color: var(--muted, #56675e);
+  font-size: 11px;
+}
+
+.enclosure-chart-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.enclosure-legend-band { width: 13px; height: 7px; border: 1px solid #89b68f; border-radius: 2px; background: #edf6ed; }
+.enclosure-legend-limit { background: #b94735; }
+.enclosure-legend-inspection { width: 13px; border-top: 1px dashed #765a9c; }
+
+.enclosure-chart-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .enclosure-chart-heading { min-height: 40px; padding-inline: 10px; }
+  .enclosure-chart-plot { height: 155px; margin-inline: 3px; }
+}

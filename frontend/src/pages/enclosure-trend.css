@@ -1,0 +1,56 @@
+.enclosure-trend-drawer .ant-drawer-body { padding: 17px 22px 24px; background: var(--page); }
+.enclosure-trend-drawer .ant-drawer-title { color: var(--forest); font-size: 19px; font-weight: 760; }
+.trend-page { display: grid; gap: 12px; }
+.trend-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.trend-toolbar .ant-segmented { border: 1px solid #deeadc; background: #e8f0e5; color: var(--forest); font-weight: 650; }
+.trend-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.trend-actions .ant-btn { color: var(--forest); font-weight: 650; }
+.trend-metadata { display: flex; min-width: 0; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 14px; color: var(--muted); font-size: 12px; }
+.trend-metadata > span { font-variant-numeric: tabular-nums; }
+.trend-reference { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.trend-reference .ant-input-number { width: 51px; }
+.trend-reference .ant-input-number-input { text-align: center; }
+.trend-loading { min-height: 170px; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--muted); }
+
+.trend-analysis { display: grid; grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); align-items: start; gap: 12px; }
+.trend-section { min-width: 0; padding: 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 11px; }
+.trend-section-heading { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+.trend-section-heading h3 { margin: 0; color: var(--forest); font-size: 16px; font-weight: 730; }
+.trend-section-heading span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.trend-muted { margin: 5px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.trend-empty-line { margin: 10px 0 0; padding: 11px; border-radius: 7px; color: var(--muted); background: #f5f8f3; font-size: 13px; }
+.trend-limit-list { max-height: 234px; margin-top: 9px; overflow: auto; scrollbar-color: #c4d4c3 transparent; }
+.trend-limit-list ul { display: grid; gap: 5px; margin: 0; padding: 0 4px 0 0; list-style: none; }
+.trend-limit-list li { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) auto; align-items: center; gap: 5px 8px; padding: 7px 8px; background: #faf8f4; border: 1px solid #f0e9dd; border-radius: 7px; font-size: 12px; }
+.trend-limit-list li > div { min-width: 0; overflow-wrap: anywhere; }
+.trend-limit-list li strong { display: block; color: #814e2f; font-weight: 710; }
+.trend-limit-list li div:first-child span { display: block; color: var(--muted); font-size: 11px; }
+.trend-limit-list time, .trend-outlier { font-variant-numeric: tabular-nums; }
+.trend-outlier { color: #aa4638; white-space: nowrap; font-weight: 740; }
+.trend-inspection-select { width: 100%; margin: 8px 0 5px; }
+.trend-inspection-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 10px; margin-bottom: 8px; color: var(--muted); font-size: 11px; }
+.trend-inspection-meta a { font-weight: 650; color: #275b40; }
+.trend-inspection-meta a:hover { text-decoration: underline; }
+.trend-comparison-scroll { overflow-x: auto; }
+.trend-comparison-table { min-width: 288px; width: 100%; border-collapse: collapse; font-size: 12px; text-align: left; font-variant-numeric: tabular-nums; }
+.trend-comparison-table th, .trend-comparison-table td { padding: 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.trend-comparison-table thead { color: var(--forest); background: #edf4ea; }
+.trend-comparison-table th { white-space: nowrap; }
+.trend-comparison-table td:last-child { min-width: 51px; }
+.trend-comparison-reading { display: grid; gap: 1px; overflow-wrap: anywhere; }
+.trend-comparison-reading time, .trend-comparison-reading span { color: var(--muted); font-size: 11px; }
+.trend-reading-form > .ant-alert { margin-bottom: 10px; }
+.trend-reading-fields { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.trend-reading-fields .ant-input-number { width: 100%; }
+
+@media (max-width: 720px) {
+  .trend-analysis { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 520px) {
+  .enclosure-trend-drawer .ant-drawer-body { padding: 12px; }
+  .enclosure-trend-drawer .ant-drawer-title { font-size: 16px; }
+  .trend-toolbar .ant-btn { padding-inline: 9px; }
+  .trend-section { padding: 10px; }
+  .trend-reference { font-size: 11px; }
+}
