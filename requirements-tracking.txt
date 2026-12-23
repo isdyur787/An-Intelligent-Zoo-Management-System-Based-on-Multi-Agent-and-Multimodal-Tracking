@@ -1,0 +1,9 @@
+# Install matching CUDA torch and torchvision first. OpenAI CLIP is loaded from
+# the adjacent data/tracking-runtime/CLIP checkout or an installed CLIP package.
+opencv-python-headless==4.11.0.86
+timm==0.9.16
+easydict>=1.13,<2
+PyYAML>=6,<7
+ftfy>=6.3,<7
+regex
+tqdm>=4.67,<5

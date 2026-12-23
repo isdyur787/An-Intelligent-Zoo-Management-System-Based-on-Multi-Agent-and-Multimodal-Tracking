@@ -1,0 +1,8 @@
+fastapi>=0.115,<1
+httpx>=0.28,<1
+langgraph>=1.2,<2
+Pillow>=11,<13
+pydantic>=2.10,<3
+python-dotenv>=1,<2
+tzdata
+uvicorn>=0.34,<1
